@@ -1,0 +1,38 @@
+{
+ "schema": "trailer-cutlist/1",
+ "title": "NORTHLIGHT TEASER 12",
+ "fps": "24",
+ "resolution": [640, 360],
+ "record_start": "01:00:00:00",
+ "target_frames": 288,
+ "grid": {"bpm": 120, "offset_seconds": 0, "beats_per_bar": 4},
+ "media": {
+  "s1": {"path": "shot01.mp4", "reel": "A001", "frames": 96, "code": 1},
+  "s2": {"path": "shot02.mp4", "reel": "A002", "frames": 96, "code": 2},
+  "s3": {"path": "shot03.mp4", "reel": "A003", "frames": 96, "code": 3},
+  "s4": {"path": "shot04.mp4", "reel": "A004", "frames": 96, "code": 4},
+  "s5": {"path": "shot05.mp4", "reel": "A005", "frames": 96, "code": 5},
+  "s6": {"path": "shot06.mp4", "reel": "A006", "frames": 96, "code": 6},
+  "s7": {"path": "shot07.mp4", "reel": "A007", "frames": 96, "code": 7},
+  "music": {"path": "cue.wav", "reel": "MUSIC"},
+  "hit": {"path": "hit.wav", "reel": "SFX"}
+ },
+ "events": [
+  {"id": "e00", "type": "black", "duration": 12, "section": "cold-open"},
+  {"id": "e01", "type": "clip", "media": "s1", "src_in": 12, "duration": 36, "section": "cold-open", "sync": "beat", "transition_in": {"type": "dissolve", "frames": 12}},
+  {"id": "e02", "type": "clip", "media": "s2", "src_in": 20, "duration": 48, "section": "cold-open", "sync": "beat"},
+  {"id": "e03", "type": "clip", "media": "s3", "src_in": 10, "duration": 24, "section": "build", "sync": "beat"},
+  {"id": "e04", "type": "clip", "media": "s4", "src_in": 30, "duration": 24, "section": "build", "sync": "beat"},
+  {"id": "e05", "type": "clip", "media": "s5", "src_in": 40, "duration": 12, "section": "build", "sync": "beat"},
+  {"id": "e06", "type": "clip", "media": "s6", "src_in": 8, "duration": 12, "section": "build", "sync": "beat"},
+  {"id": "e07", "type": "black", "duration": 24, "section": "stopdown", "stopdown": true, "sync": "beat"},
+  {"id": "e08", "type": "title", "text": "NORTHLIGHT\nCOMING SOON", "duration": 48, "section": "title", "sync": "beat"},
+  {"id": "e09", "type": "clip", "media": "s7", "src_in": 24, "duration": 36, "section": "button", "sync": "beat"},
+  {"id": "e10", "type": "black", "duration": 12, "section": "black", "sync": "beat"}
+ ],
+ "audio": [
+  {"media": "music", "track": "A1", "record_in": 0, "src_in": 0, "duration": 168, "fade_out": 1},
+  {"media": "music", "track": "A1", "record_in": 192, "src_in": 192, "duration": 96, "fade_out": 12},
+  {"media": "hit", "track": "A2", "record_in": 192, "src_in": 0, "duration": 24}
+ ]
+}

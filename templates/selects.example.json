@@ -1,0 +1,62 @@
+{
+ "title": "WORKING TITLE TEASER",
+ "fps": "24",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "media": {
+  "a001_c003": {
+   "path": "selects/a001_c003.mov",
+   "reel": "A001",
+   "start_tc": "10:12:04:00",
+   "frames": 240
+  },
+  "a001_c007": {
+   "path": "selects/a001_c007.mov",
+   "reel": "A001",
+   "start_tc": "10:19:41:12",
+   "frames": 192
+  },
+  "music": {
+   "path": "music/cue_v3.wav",
+   "reel": "MUSIC"
+  },
+  "hit": {
+   "path": "sfx/hit.wav",
+   "reel": "SFX"
+  }
+ },
+ "music": "music",
+ "cards": {
+  "title": "WORKING TITLE\n14 MARCH"
+ },
+ "selects": [
+  {
+   "media": "a001_c003",
+   "in": 12,
+   "out": 220,
+   "role": [
+    "cold-open",
+    "build"
+   ]
+  },
+  {
+   "media": "a001_c007",
+   "in": 0,
+   "out": 180,
+   "role": [
+    "climax",
+    "button"
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "media": "hit",
+   "at": "title",
+   "frames": 48,
+   "gain_db": 0
+  }
+ ]
+}

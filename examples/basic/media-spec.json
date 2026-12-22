@@ -1,0 +1,76 @@
+{
+ "fps": "24",
+ "size": [
+  640,
+  360
+ ],
+ "clips": [
+  {
+   "name": "shot01",
+   "frames": 96
+  },
+  {
+   "name": "shot02",
+   "frames": 96
+  },
+  {
+   "name": "shot03",
+   "frames": 96
+  },
+  {
+   "name": "shot04",
+   "frames": 96
+  },
+  {
+   "name": "shot05",
+   "frames": 96
+  },
+  {
+   "name": "shot06",
+   "frames": 96
+  },
+  {
+   "name": "shot07",
+   "frames": 96
+  }
+ ],
+ "music": {
+  "name": "cue",
+  "bpm": 120,
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "label": "intro",
+    "bars": 2,
+    "layers": [
+     "drone"
+    ]
+   },
+   {
+    "label": "build",
+    "bars": 1.5,
+    "layers": [
+     "drone",
+     "pulse",
+     "riser"
+    ]
+   },
+   {
+    "label": "stopdown",
+    "bars": 0.5,
+    "layers": []
+   },
+   {
+    "label": "title",
+    "bars": 2,
+    "layers": [
+     "hit",
+     "drums"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  "hit"
+ ]
+}

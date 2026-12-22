@@ -1,0 +1,216 @@
+{
+ "title": "LOWTIDE TEASER 30",
+ "fps": "24",
+ "resolution": [
+  640,
+  360
+ ],
+ "media": {
+  "s01": {
+   "path": "shot01.mp4",
+   "reel": "A001",
+   "frames": 150,
+   "code": 1
+  },
+  "s02": {
+   "path": "shot02.mp4",
+   "reel": "A002",
+   "frames": 150,
+   "code": 2
+  },
+  "s03": {
+   "path": "shot03.mp4",
+   "reel": "A003",
+   "frames": 150,
+   "code": 3
+  },
+  "s04": {
+   "path": "shot04.mp4",
+   "reel": "A004",
+   "frames": 150,
+   "code": 4
+  },
+  "s05": {
+   "path": "shot05.mp4",
+   "reel": "A005",
+   "frames": 150,
+   "code": 5
+  },
+  "s06": {
+   "path": "shot06.mp4",
+   "reel": "A006",
+   "frames": 150,
+   "code": 6
+  },
+  "s07": {
+   "path": "shot07.mp4",
+   "reel": "A007",
+   "frames": 150,
+   "code": 7
+  },
+  "s08": {
+   "path": "shot08.mp4",
+   "reel": "A008",
+   "frames": 150,
+   "code": 8
+  },
+  "s09": {
+   "path": "shot09.mp4",
+   "reel": "A009",
+   "frames": 150,
+   "code": 9
+  },
+  "s10": {
+   "path": "shot10.mp4",
+   "reel": "A010",
+   "frames": 150,
+   "code": 10
+  },
+  "s11": {
+   "path": "shot11.mp4",
+   "reel": "A011",
+   "frames": 150,
+   "code": 11
+  },
+  "s12": {
+   "path": "shot12.mp4",
+   "reel": "A012",
+   "frames": 150,
+   "code": 12
+  },
+  "music": {
+   "path": "cue.wav",
+   "reel": "MUSIC"
+  },
+  "hit": {
+   "path": "hit.wav",
+   "reel": "SFX"
+  },
+  "riser": {
+   "path": "riser.wav",
+   "reel": "SFX"
+  }
+ },
+ "music": "music",
+ "cards": {
+  "title": "LOWTIDE\nTHIS SPRING"
+ },
+ "selects": [
+  {
+   "media": "s01",
+   "in": 4,
+   "out": 146,
+   "role": [
+    "cold-open"
+   ]
+  },
+  {
+   "media": "s02",
+   "in": 4,
+   "out": 146,
+   "role": [
+    "cold-open"
+   ]
+  },
+  {
+   "media": "s03",
+   "in": 4,
+   "out": 146,
+   "role": [
+    "build"
+   ]
+  },
+  {
+   "media": "s04",
+   "in": 4,
+   "out": 146,
+   "role": [
+    "build"
+   ]
+  },
+  {
+   "media": "s05",
+   "in": 4,
+   "out": 146,
+   "role": [
+    "build"
+   ]
+  },
+  {
+   "media": "s06",
+   "in": 4,
+   "out": 146,
+   "role": [
+    "build"
+   ]
+  },
+  {
+   "media": "s07",
+   "in": 4,
+   "out": 146,
+   "role": [
+    "build",
+    "climax"
+   ]
+  },
+  {
+   "media": "s08",
+   "in": 4,
+   "out": 146,
+   "role": [
+    "climax"
+   ]
+  },
+  {
+   "media": "s09",
+   "in": 4,
+   "out": 146,
+   "role": [
+    "climax"
+   ]
+  },
+  {
+   "media": "s10",
+   "in": 4,
+   "out": 146,
+   "role": [
+    "climax"
+   ]
+  },
+  {
+   "media": "s11",
+   "in": 4,
+   "out": 146,
+   "role": [
+    "climax"
+   ]
+  },
+  {
+   "media": "s12",
+   "in": 4,
+   "out": 146,
+   "role": [
+    "button"
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "media": "riser",
+   "ending_at": "stopdown",
+   "frames": 48,
+   "gain_db": -6
+  },
+  {
+   "media": "hit",
+   "at": "climax",
+   "frames": 24
+  },
+  {
+   "media": "hit",
+   "at": "title",
+   "frames": 24,
+   "gain_db": 2
+  }
+ ]
+}

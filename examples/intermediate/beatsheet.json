@@ -1,0 +1,133 @@
+{
+ "schema": "trailer-beatsheet/1",
+ "preset": "teaser-30",
+ "fps": "24",
+ "duration_seconds": 30,
+ "duration_frames": 720,
+ "sections": [
+  {
+   "name": "cold-open",
+   "kind": "picture",
+   "start_seconds": 0.0,
+   "end_seconds": 5.0,
+   "start_frame": 0,
+   "end_frame": 120,
+   "start_timecode": "00:00:00:00",
+   "intensity": [
+    0.6,
+    0.45
+   ],
+   "snapped_to": "start",
+   "shot_seconds": [
+    2.5,
+    2.0
+   ],
+   "shots_estimate": 2
+  },
+  {
+   "name": "build",
+   "kind": "picture",
+   "start_seconds": 5.0,
+   "end_seconds": 15.0,
+   "start_frame": 120,
+   "end_frame": 360,
+   "start_timecode": "00:00:05:00",
+   "intensity": [
+    0.3,
+    0.75
+   ],
+   "snapped_to": "section",
+   "shot_seconds": [
+    2.0,
+    1.0
+   ],
+   "shots_estimate": 7
+  },
+  {
+   "name": "stopdown",
+   "kind": "stopdown",
+   "start_seconds": 15.0,
+   "end_seconds": 16.25,
+   "start_frame": 360,
+   "end_frame": 390,
+   "start_timecode": "00:00:15:00",
+   "intensity": [
+    0.05,
+    0.05
+   ],
+   "snapped_to": "section"
+  },
+  {
+   "name": "climax",
+   "kind": "picture",
+   "start_seconds": 16.25,
+   "end_seconds": 25.0,
+   "start_frame": 390,
+   "end_frame": 600,
+   "start_timecode": "00:00:16:06",
+   "intensity": [
+    0.85,
+    1.0
+   ],
+   "snapped_to": "section",
+   "shot_seconds": [
+    0.75,
+    0.25
+   ],
+   "shots_estimate": 18
+  },
+  {
+   "name": "title",
+   "kind": "title",
+   "start_seconds": 25.0,
+   "end_seconds": 27.5,
+   "start_frame": 600,
+   "end_frame": 660,
+   "start_timecode": "00:00:25:00",
+   "intensity": [
+    0.55,
+    0.45
+   ],
+   "snapped_to": "section"
+  },
+  {
+   "name": "button",
+   "kind": "picture",
+   "start_seconds": 27.5,
+   "end_seconds": 29.375,
+   "start_frame": 660,
+   "end_frame": 705,
+   "start_timecode": "00:00:27:12",
+   "intensity": [
+    0.4,
+    0.3
+   ],
+   "snapped_to": "downbeat",
+   "shot_seconds": [
+    2.0,
+    2.0
+   ],
+   "shots_estimate": 1
+  },
+  {
+   "name": "black",
+   "kind": "black",
+   "start_seconds": 29.375,
+   "end_seconds": 30,
+   "start_frame": 705,
+   "end_frame": 720,
+   "start_timecode": "00:00:29:09",
+   "intensity": [
+    0.0,
+    0.0
+   ],
+   "snapped_to": "beat"
+  }
+ ],
+ "notes": [],
+ "grid": {
+  "bpm": 96,
+  "beats_per_bar": 4,
+  "offset_seconds": 0.0
+ }
+}

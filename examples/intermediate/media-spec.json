@@ -1,0 +1,106 @@
+{
+ "fps": "24",
+ "size": [
+  640,
+  360
+ ],
+ "clips": [
+  {
+   "name": "shot01",
+   "frames": 150
+  },
+  {
+   "name": "shot02",
+   "frames": 150
+  },
+  {
+   "name": "shot03",
+   "frames": 150
+  },
+  {
+   "name": "shot04",
+   "frames": 150
+  },
+  {
+   "name": "shot05",
+   "frames": 150
+  },
+  {
+   "name": "shot06",
+   "frames": 150
+  },
+  {
+   "name": "shot07",
+   "frames": 150
+  },
+  {
+   "name": "shot08",
+   "frames": 150
+  },
+  {
+   "name": "shot09",
+   "frames": 150
+  },
+  {
+   "name": "shot10",
+   "frames": 150
+  },
+  {
+   "name": "shot11",
+   "frames": 150
+  },
+  {
+   "name": "shot12",
+   "frames": 150
+  }
+ ],
+ "music": {
+  "name": "cue",
+  "bpm": 96,
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "label": "intro",
+    "bars": 2,
+    "layers": [
+     "drone"
+    ]
+   },
+   {
+    "label": "build",
+    "bars": 4,
+    "layers": [
+     "drone",
+     "pulse",
+     "riser"
+    ]
+   },
+   {
+    "label": "stopdown",
+    "bars": 0.5,
+    "layers": []
+   },
+   {
+    "label": "climax",
+    "bars": 3.5,
+    "layers": [
+     "drone",
+     "pulse",
+     "drums",
+     "hit"
+    ]
+   },
+   {
+    "label": "tail",
+    "bars": 2,
+    "layers": [
+     "boom"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  "hit",
+  "riser"
+ ]
+}

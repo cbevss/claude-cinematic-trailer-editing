@@ -1,0 +1,259 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "trailer-cutlist/1",
+ "description": "Cut list read by the scripts. Positions and durations are integer frames at fps. Record positions are implied by event order. scripts/cutlist.py adds the cross-field checks a schema cannot express.",
+ "type": "object",
+ "required": [
+  "schema",
+  "fps",
+  "media",
+  "events"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema": {
+   "const": "trailer-cutlist/1"
+  },
+  "title": {
+   "type": "string"
+  },
+  "fps": {
+   "type": "string",
+   "description": "24, 25, 30, 24000/1001, 30000/1001 or 60000/1001"
+  },
+  "drop_frame": {
+   "type": "boolean",
+   "description": "29.97 and 59.94 only"
+  },
+  "record_start": {
+   "type": "string",
+   "pattern": "^\\d{2}:\\d{2}:\\d{2}[:;.]\\d{2}$"
+  },
+  "resolution": {
+   "type": "array",
+   "items": {
+    "type": "integer",
+    "minimum": 2,
+    "multipleOf": 2
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "target_frames": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "grid": {
+   "type": "object",
+   "properties": {
+    "bpm": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    },
+    "offset_seconds": {
+     "type": "number"
+    },
+    "beats": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "minItems": 1,
+     "description": "measured beat times in seconds, ascending, when the tempo is not constant"
+    },
+    "beats_per_bar": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "subdivision": {
+     "type": "integer",
+     "minimum": 1
+    }
+   },
+   "additionalProperties": false
+  },
+  "media": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "path"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "path": {
+      "type": "string"
+     },
+     "reel": {
+      "type": "string",
+      "pattern": "^[A-Z0-9_]{1,8}$"
+     },
+     "start_tc": {
+      "type": "string"
+     },
+     "frames": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "code": {
+      "type": "integer",
+      "description": "clip number burnt into make_test_media.py clips"
+     }
+    }
+   }
+  },
+  "events": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "type",
+     "duration"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "type": {
+      "enum": [
+       "clip",
+       "title",
+       "black"
+      ]
+     },
+     "duration": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "media": {
+      "type": "string"
+     },
+     "src_in": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "text": {
+      "type": "string"
+     },
+     "section": {
+      "type": "string"
+     },
+     "sync": {
+      "enum": [
+       "beat",
+       "off",
+       "free"
+      ]
+     },
+     "stopdown": {
+      "type": "boolean"
+     },
+     "note": {
+      "type": "string"
+     },
+     "transition_in": {
+      "type": "object",
+      "required": [
+       "type"
+      ],
+      "properties": {
+       "type": {
+        "enum": [
+         "cut",
+         "dissolve"
+        ]
+       },
+       "frames": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 999
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "allOf": [
+     {
+      "if": {
+       "properties": {
+        "type": {
+         "const": "clip"
+        }
+       }
+      },
+      "then": {
+       "required": [
+        "media",
+        "src_in"
+       ]
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "type": {
+         "const": "title"
+        }
+       }
+      },
+      "then": {
+       "required": [
+        "text"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "audio": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "media",
+     "record_in",
+     "src_in",
+     "duration"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "media": {
+      "type": "string"
+     },
+     "track": {
+      "enum": [
+       "A1",
+       "A2",
+       "A3"
+      ]
+     },
+     "record_in": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "src_in": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "duration": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "gain_db": {
+      "type": "number"
+     },
+     "fade_in": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "fade_out": {
+      "type": "integer",
+      "minimum": 0
+     }
+    }
+   }
+  }
+ }
+}

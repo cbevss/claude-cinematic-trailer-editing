@@ -1,0 +1,56 @@
+{
+  "schema": "trailer-presets/1",
+  "note": "Starting structures, not industry statistics. Section names follow the cold open, introduction, escalation, climax, button shape; share is of the time left after the fixed-length sections; shot is the target shot length in seconds at the start and end of the section; intensity is the planned 0-1 tension at the start and end.",
+  "presets": {
+    "teaser-15": [
+      {"name": "cold-open", "share": 0.25, "shot": [1.5, 1.0], "intensity": [0.65, 0.55]},
+      {"name": "build", "share": 0.45, "shot": [1.25, 0.75], "intensity": [0.35, 0.8]},
+      {"name": "stopdown", "seconds": 1.0, "kind": "stopdown", "intensity": [0.05, 0.05]},
+      {"name": "climax", "share": 0.3, "shot": [0.5, 0.25], "intensity": [0.9, 1.0]},
+      {"name": "title", "seconds": 2.5, "kind": "title", "intensity": [0.55, 0.4]}
+    ],
+    "teaser-30": [
+      {"name": "cold-open", "share": 0.22, "shot": [2.5, 2.0], "intensity": [0.6, 0.45]},
+      {"name": "build", "share": 0.45, "shot": [2.0, 1.0], "intensity": [0.3, 0.75]},
+      {"name": "stopdown", "seconds": 1.5, "kind": "stopdown", "intensity": [0.05, 0.05]},
+      {"name": "climax", "share": 0.33, "shot": [0.75, 0.25], "intensity": [0.85, 1.0]},
+      {"name": "title", "seconds": 3.0, "kind": "title", "intensity": [0.55, 0.45]},
+      {"name": "button", "seconds": 2.0, "shot": [2.0, 2.0], "intensity": [0.4, 0.3]},
+      {"name": "black", "seconds": 0.5, "kind": "black", "intensity": [0.0, 0.0]}
+    ],
+    "trailer-60": [
+      {"name": "cold-open", "share": 0.15, "shot": [2.5, 2.0], "intensity": [0.6, 0.45]},
+      {"name": "introduction", "share": 0.25, "shot": [3.0, 2.0], "intensity": [0.25, 0.45]},
+      {"name": "escalation", "share": 0.3, "shot": [2.0, 1.0], "intensity": [0.45, 0.75]},
+      {"name": "stopdown", "seconds": 2.0, "kind": "stopdown", "intensity": [0.05, 0.05]},
+      {"name": "climax", "share": 0.3, "shot": [1.0, 0.25], "intensity": [0.8, 1.0]},
+      {"name": "title", "seconds": 4.0, "kind": "title", "intensity": [0.55, 0.45]},
+      {"name": "button", "seconds": 3.0, "shot": [3.0, 3.0], "intensity": [0.4, 0.3]},
+      {"name": "black", "seconds": 0.5, "kind": "black", "intensity": [0.0, 0.0]}
+    ],
+    "trailer-90": [
+      {"name": "cold-open", "share": 0.13, "shot": [3.0, 2.0], "intensity": [0.6, 0.45]},
+      {"name": "introduction", "share": 0.25, "shot": [3.0, 2.0], "intensity": [0.2, 0.4]},
+      {"name": "escalation", "share": 0.24, "shot": [2.0, 1.25], "intensity": [0.45, 0.7]},
+      {"name": "stopdown-1", "seconds": 1.5, "kind": "stopdown", "intensity": [0.1, 0.1]},
+      {"name": "turn", "share": 0.15, "shot": [3.0, 2.0], "intensity": [0.3, 0.55]},
+      {"name": "stopdown-2", "seconds": 1.5, "kind": "stopdown", "intensity": [0.05, 0.05]},
+      {"name": "climax", "share": 0.23, "shot": [1.0, 0.25], "intensity": [0.8, 1.0]},
+      {"name": "title", "seconds": 4.0, "kind": "title", "intensity": [0.55, 0.45]},
+      {"name": "button", "seconds": 4.0, "shot": [4.0, 4.0], "intensity": [0.4, 0.3]},
+      {"name": "black", "seconds": 0.5, "kind": "black", "intensity": [0.0, 0.0]}
+    ],
+    "trailer-150": [
+      {"name": "cold-open", "share": 0.12, "shot": [3.5, 2.5], "intensity": [0.6, 0.45]},
+      {"name": "introduction", "share": 0.27, "shot": [3.5, 2.5], "intensity": [0.2, 0.4]},
+      {"name": "escalation", "share": 0.24, "shot": [2.5, 1.5], "intensity": [0.4, 0.7]},
+      {"name": "stopdown-1", "seconds": 2.0, "kind": "stopdown", "intensity": [0.1, 0.1]},
+      {"name": "turn", "share": 0.16, "shot": [3.5, 2.0], "intensity": [0.3, 0.6]},
+      {"name": "stopdown-2", "seconds": 2.0, "kind": "stopdown", "intensity": [0.05, 0.05]},
+      {"name": "climax", "share": 0.21, "shot": [1.25, 0.25], "intensity": [0.75, 1.0]},
+      {"name": "title", "seconds": 5.0, "kind": "title", "intensity": [0.55, 0.45]},
+      {"name": "button", "seconds": 5.0, "shot": [5.0, 5.0], "intensity": [0.4, 0.3]},
+      {"name": "black", "seconds": 1.0, "kind": "black", "intensity": [0.0, 0.0]}
+    ]
+  }
+}
